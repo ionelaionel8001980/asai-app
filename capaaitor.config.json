@@ -1,0 +1,9 @@
+{
+  "appId": "com.leo.asai",
+  "appName": "ASAI",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "http",
+    "cleartext": true
+  }
+}
